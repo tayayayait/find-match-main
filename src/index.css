@@ -1,0 +1,154 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Student-Company Matching Platform Design System */
+
+@layer base {
+  :root {
+    /* Brand Colors - HSL */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+
+    /* Primary: #1976D2 */
+    --primary: 210 79% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary/Accent: #FF9800 */
+    --secondary: 36 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted: Gray50 #F5F5F5 */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Accent same as secondary for highlights */
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive: Error #F44336 */
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success: #4CAF50 */
+    --success: 122 39% 49%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: #FFC107 */
+    --warning: 45 100% 51%;
+    --warning-foreground: 0 0% 13%;
+
+    /* Border: #E0E0E0 */
+    --border: 0 0% 88%;
+    /* Input Border: #CCCCCC */
+    --input: 0 0% 80%;
+    --ring: 210 79% 46%;
+
+    --radius: 0.5rem;
+
+    /* Text Colors */
+    --text-primary: 0 0% 13%;
+    --text-secondary: 0 0% 40%;
+    --text-placeholder: 0 0% 67%;
+    --text-disabled: 0 0% 53%;
+
+    /* Chip/Tag */
+    --chip-bg: 0 0% 94%;
+    --chip-text: 0 0% 40%;
+    --chip-selected-bg: 210 79% 46%;
+    --chip-selected-text: 0 0% 100%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 40%;
+    --sidebar-primary: 210 79% 46%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 13%;
+    --sidebar-border: 0 0% 88%;
+    --sidebar-ring: 210 79% 46%;
+  }
+
+  .dark {
+    --background: 0 0% 9%;
+    --foreground: 0 0% 96%;
+
+    --card: 0 0% 13%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 0 0% 13%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 210 79% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 36 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 17%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 122 39% 49%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 100% 51%;
+    --warning-foreground: 0 0% 13%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 25%;
+    --ring: 210 79% 56%;
+
+    --text-primary: 0 0% 96%;
+    --text-secondary: 0 0% 65%;
+    --text-placeholder: 0 0% 50%;
+    --text-disabled: 0 0% 40%;
+
+    --chip-bg: 0 0% 20%;
+    --chip-text: 0 0% 80%;
+    --chip-selected-bg: 210 79% 56%;
+    --chip-selected-text: 0 0% 100%;
+
+    --sidebar-background: 0 0% 9%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 210 79% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 17%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 210 79% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+}
